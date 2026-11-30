@@ -120,7 +120,7 @@ const projectsData = {
         challenge: "Créer une vitrine immersive sans framework lourd : animer une scène 3D, présenter 33 technologies et conserver un chargement rapide sur mobile comme sur desktop.",
         links: [
             { label: "Visiter le projet", url: "https://mon-portfolio-ten-topaz.vercel.app" },
-            { label: "Voir le code source", url: "https://github.com/abdalahfall862-coder/mon-portfolio", variant: "secondary" }
+            { label: "Voir le code source", url: "https://github.com/abdalahfall862-coder/MAF-portfolio", variant: "secondary" }
         ],
         card: {
             match: "MATCH 02", tag: "FINAL", span: "lg:col-span-4", delay: "80ms",
